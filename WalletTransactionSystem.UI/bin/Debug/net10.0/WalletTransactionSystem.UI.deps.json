@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "WalletTransactionSystem.UI/1.0.0": {
+        "dependencies": {
+          "WalletTransactionSystem.BLL": "1.0.0",
+          "WalletTransactionSystem.DAL": "1.0.0"
+        },
+        "runtime": {
+          "WalletTransactionSystem.UI.dll": {}
+        }
+      },
+      "WalletTransactionSystem.BLL/1.0.0": {
+        "dependencies": {
+          "WalletTransactionSystem.DAL": "1.0.0"
+        },
+        "runtime": {
+          "WalletTransactionSystem.BLL.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "WalletTransactionSystem.DAL/1.0.0": {
+        "runtime": {
+          "WalletTransactionSystem.DAL.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WalletTransactionSystem.UI/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "WalletTransactionSystem.BLL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "WalletTransactionSystem.DAL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
