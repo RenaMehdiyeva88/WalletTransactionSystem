@@ -9,3 +9,7 @@ C:\Users\Emil\source\repos\WalletTransactionSystem\WalletTransactionSystem.DAL\o
 C:\Users\Emil\source\repos\WalletTransactionSystem\WalletTransactionSystem.DAL\obj\Debug\net10.0\refint\WalletTransactionSystem.DAL.dll
 C:\Users\Emil\source\repos\WalletTransactionSystem\WalletTransactionSystem.DAL\obj\Debug\net10.0\WalletTransactionSystem.DAL.pdb
 C:\Users\Emil\source\repos\WalletTransactionSystem\WalletTransactionSystem.DAL\obj\Debug\net10.0\ref\WalletTransactionSystem.DAL.dll
+C:\Users\Emil\source\repos\WalletTransactionSystem\WalletTransactionSystem.DAL\bin\Debug\net10.0\WalletTransactionSystem.DAL.runtimeconfig.json
+C:\Users\Emil\source\repos\WalletTransactionSystem\WalletTransactionSystem.DAL\obj\Debug\net10.0\WalletTransactionSystem.DAL.csproj.AssemblyReference.cache
+C:\Users\Emil\source\repos\WalletTransactionSystem\WalletTransactionSystem.DAL\obj\Debug\net10.0\WalletTransactionSystem.DAL.sourcelink.json
+C:\Users\Emil\source\repos\WalletTransactionSystem\WalletTransactionSystem.DAL\obj\Debug\net10.0\WalletTransactionSystem.DAL.genruntimeconfig.cache

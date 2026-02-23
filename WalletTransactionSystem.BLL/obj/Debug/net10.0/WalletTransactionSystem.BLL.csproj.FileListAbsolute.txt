@@ -13,3 +13,6 @@ C:\Users\Emil\source\repos\WalletTransactionSystem\WalletTransactionSystem.BLL\o
 C:\Users\Emil\source\repos\WalletTransactionSystem\WalletTransactionSystem.BLL\obj\Debug\net10.0\refint\WalletTransactionSystem.BLL.dll
 C:\Users\Emil\source\repos\WalletTransactionSystem\WalletTransactionSystem.BLL\obj\Debug\net10.0\WalletTransactionSystem.BLL.pdb
 C:\Users\Emil\source\repos\WalletTransactionSystem\WalletTransactionSystem.BLL\obj\Debug\net10.0\ref\WalletTransactionSystem.BLL.dll
+C:\Users\Emil\source\repos\WalletTransactionSystem\WalletTransactionSystem.BLL\bin\Debug\net10.0\WalletTransactionSystem.BLL.runtimeconfig.json
+C:\Users\Emil\source\repos\WalletTransactionSystem\WalletTransactionSystem.BLL\obj\Debug\net10.0\WalletTransactionSystem.BLL.sourcelink.json
+C:\Users\Emil\source\repos\WalletTransactionSystem\WalletTransactionSystem.BLL\obj\Debug\net10.0\WalletTransactionSystem.BLL.genruntimeconfig.cache
